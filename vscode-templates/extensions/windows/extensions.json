@@ -2,6 +2,7 @@
   "recommendations": [
     "adrianwilczynski.asp-net-core-switcher",
     "alefragnani.project-manager",
+    "anthropic.claude-code",
     "bibhasdn.django-html",
     "bmewburn.vscode-intelephense-client",
     "bradlc.vscode-tailwindcss",
