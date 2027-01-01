@@ -2,6 +2,7 @@
   "recommendations": [
     "42crunch.vscode-openapi",
     "adrianwilczynski.asp-net-core-switcher",
+    "anthropic.claude-code",
     "batisteo.vscode-django",
     "bmewburn.vscode-intelephense-client",
     "bradlc.vscode-tailwindcss",
